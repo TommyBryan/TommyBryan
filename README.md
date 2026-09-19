@@ -1,16 +1,16 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Tommy Hernandez Arroyo
+Hi My name is Tommy Hernandez Arroyo
 ===============================================================================================================================================
 
 Software Engineering
 --------------------
 
-I'm a 20 year old, passionate about coding, looking to polish my skills in any area.
+I'm a 20-year-old, passionate about coding, and looking to polish my skills in any area.
 
 * 🌍  I'm based in Puerto Rico
 * ✉️  You can contact me at [tommybryan0713@gmail.com](mailto:tommybryan0713@gmail.com)
-* 🚀  I'm currently working on [iNtellecta](http://https://github.com/TommyBryan/iNtellecta)
-* 🧠  I'm currently learning Supabase
-* 💬  Ask me about I love Anime and Spider-Man
+* 🚀  Worked on [iNtellecta](http://https://github.com/TommyBryan/iNtellecta)
+* 🧠  I'm currently learning about AI Agents
+* 💬  Ask me about anime, Pokemon, and Spider-Man!
 
 <a href="https://www.github.com/TommyBryan" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/github/followers/TommyBryan?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
