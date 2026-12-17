@@ -4,7 +4,7 @@ Hi My name is Tommy Hernandez Arroyo
 Software Engineering
 --------------------
 
-I'm a 20-year-old, passionate about coding, and looking to polish my skills in any area.
+I'm a 21-year-old, passionate about coding, and looking to polish my skills in any area.
 
 * 🌍  I'm based in Puerto Rico
 * ✉️  You can contact me at [tommybryan0713@gmail.com](mailto:tommybryan0713@gmail.com)
